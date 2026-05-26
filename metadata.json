@@ -1,0 +1,6 @@
+{
+  "name": "Smart Exam Morocco",
+  "description": "Moroccan National & Regional Exam Management and Invigilation Scheduling System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
